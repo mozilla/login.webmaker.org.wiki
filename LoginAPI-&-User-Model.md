@@ -83,7 +83,7 @@ sendEngagements: { << as in, email
             }
 
         Security:
-            Must be authenticated against Persona
+            Requires basicauth shared secret
             
             Check the session variable for "auth" attribute.
             
@@ -107,7 +107,7 @@ sendEngagements: { << as in, email
             }
 
         Security:
-            Must be authenticated against Persona
+            Requires basicauth shared secret
             
             Check the session variable for "auth" attribute.
             
@@ -131,7 +131,7 @@ sendEngagements: { << as in, email
             }
 
         Security:
-            Must be authenticated against Persona
+            Requires basicauth shared secret
             
             Check the session variable for "auth" attribute.
 
@@ -155,30 +155,7 @@ sendEngagements: { << as in, email
             }
 
         Security:
-            Must be authenticated against Persona
+            Requires basicauth shared secret
             
             Check the session variable for "auth" attribute.
             
-5. POST /user/verify
-
-        Purpose:
-
-            Authenticate against Persona, then check if the user is a Webmaker
-    
-        Call Parameters:
-           :id - the "_id" parameter of the Webmaker User model (see schema at top of page)
-    
-        Expected info:
-            
-            N/A
-    
-        Return:
-            {
-                 err: STRING,
-                 success: BOOL
-            }
-
-        Security:
-            Must be authenticated against Persona
-            
-            Check the session variable for "auth" attribute.
