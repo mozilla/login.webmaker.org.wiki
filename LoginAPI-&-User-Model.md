@@ -10,7 +10,7 @@ email: {
     required: true,
     unique: true
 },
-subdomain: {
+username: {
     type: String,
     required: true,
     unique: true,
