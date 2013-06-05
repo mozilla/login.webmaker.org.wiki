@@ -133,7 +133,7 @@ sendEngagements: { << as in, email
 
         Purpose:
 
-            Delete a User from the Webmaker database, and cascade delete calls to all Webmaker tools with content associated with the (now deleted) user.
+            Delete a User from the Webmaker database
     
         Call Parameters:
            :id - the "_id" parameter of the Webmaker User model (see schema at top of page)
