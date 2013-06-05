@@ -84,9 +84,7 @@ sendEngagements: { << as in, email
 
         Security:
             Requires basicauth shared secret
-            
-            Check the session variable for "auth" attribute.
-            
+                        
 2. PUT /user/:id
 
         Purpose:
@@ -108,9 +106,7 @@ sendEngagements: { << as in, email
 
         Security:
             Requires basicauth shared secret
-            
-            Check the session variable for "auth" attribute.
-            
+                        
 3. GET /user/:id
 
         Purpose:
@@ -133,8 +129,6 @@ sendEngagements: { << as in, email
         Security:
             Requires basicauth shared secret
             
-            Check the session variable for "auth" attribute.
-
 4. DELETE /user/:id 
 
         Purpose:
@@ -156,6 +150,4 @@ sendEngagements: { << as in, email
 
         Security:
             Requires basicauth shared secret
-            
-            Check the session variable for "auth" attribute.
-            
+                        
