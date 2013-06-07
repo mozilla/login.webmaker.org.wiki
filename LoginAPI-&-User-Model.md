@@ -144,8 +144,7 @@ sendEngagements: { << as in, email
     
         Return:
             {
-                 err: STRING,
-                 success: BOOL
+                 err: STRING
             }
 
         Security:
