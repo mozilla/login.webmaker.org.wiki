@@ -64,13 +64,14 @@ sendEngagements: { << as in, email
             
             {
                 email: STRING | Persona email,
-                name: STRING,
+                username: STRING,
             }
             
             Maximum: 
              {
                 email: STRING | Persona email,
-                name: STRING,
+                username: STRING,
+                fullname: STRING,
                 isAdmin: BOOL,
                 isSuspended: BOOL
             }
