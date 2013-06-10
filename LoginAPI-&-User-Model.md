@@ -16,6 +16,11 @@ username: {
     unique: true,
     validate: { // alphanumeric + "_-" + 20 char max }
 },
+fullName: {
+    type: String,
+    required: false,
+    unique: false
+},
 createdAt: {
     type: Date,
     required: true,
