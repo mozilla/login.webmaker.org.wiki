@@ -58,9 +58,6 @@
 
 ## Login RESTful APIs
 
-## 5. API Reference <span id="api"></span>
-
-
 1. `POST /user `
 
         Purpose:
